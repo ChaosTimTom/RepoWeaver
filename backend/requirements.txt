@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+chromadb
+ollama
+networkx
+pydantic>=2,<3
+pydantic-settings
+requests
+diff-match-patch
+psutil
+tenacity
